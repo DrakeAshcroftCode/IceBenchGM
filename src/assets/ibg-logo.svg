@@ -1,0 +1,41 @@
+<svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 350) rotate(90) scale(320 430)">
+      <stop stop-color="#7FCEFF" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#7FCEFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cubeFront" x1="290" y1="250" x2="610" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D3F2FF"/>
+      <stop offset="1" stop-color="#1F86D2"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="170" y1="300" x2="410" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A6E4FF"/>
+      <stop offset="1" stop-color="#0F4B9A"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="490" y1="300" x2="730" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9FDFFF"/>
+      <stop offset="1" stop-color="#0D3F88"/>
+    </linearGradient>
+    <linearGradient id="faceText" x1="290" y1="360" x2="610" y2="530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D9F2FF"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="450" cy="352" rx="392" ry="275" fill="url(#bgGlow)"/>
+
+  <polygon points="450,125 705,210 450,305 195,210" fill="#EAF9FF" stroke="#083A85" stroke-width="9"/>
+  <polygon points="195,210 450,305 450,612 195,507" fill="url(#cubeLeft)" stroke="#083A85" stroke-width="9"/>
+  <polygon points="705,210 450,305 450,612 705,507" fill="url(#cubeRight)" stroke="#083A85" stroke-width="9"/>
+  <polygon points="450,305 610,252 610,560 450,612 290,560 290,252" fill="url(#cubeFront)" stroke="#0A4A98" stroke-width="8"/>
+
+  <path d="M450 305L450 612" stroke="#0B4A95" stroke-width="8"/>
+  <path d="M290 252L450 305L610 252" stroke="#0F5CAA" stroke-width="7"/>
+
+  <path d="M330 365H378V560H330V365Z" fill="url(#faceText)"/>
+  <path d="M408 365H510C551 365 574 389 574 420C574 446 559 463 535 469C563 474 581 494 581 523C581 554 557 580 510 580H408V365ZM456 409V452H504C519 452 527 444 527 430C527 418 519 409 504 409H456ZM456 490V536H510C526 536 535 526 535 513C535 499 525 490 510 490H456Z" fill="url(#faceText)"/>
+  <path d="M615 366H736V409H661V453H721V497H661V536H736V580H615V366Z" fill="url(#faceText)"/>
+
+  <path d="M251 523L218 479" stroke="#B8EEFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M642 533L683 488" stroke="#B8EEFF" stroke-width="10" stroke-linecap="round"/>
+</svg>
